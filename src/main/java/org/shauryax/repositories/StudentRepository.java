@@ -39,25 +39,41 @@ public class StudentRepository {
         }
     }
 
-  
+
+
 
     public StudentEntity getStudentById(Integer StudentId) {
         StudentEntity studentEntity = new StudentEntity();
         Connection conn = DBConnections.getConnection();
         PreparedStatement pstmt = null;
         String query = "select * from student where stud_id = ?";
+        int id = 8;
 
         try {
             pstmt = conn.prepareStatement(query);
-            int id;
             pstmt.setInt(1,id);
             ResultSet rs = pstmt.executeQuery();
+            while (rs.next()) {
+                int studentId = rs.getInt("stud_id");
+                String name = rs.getString("name");
+                int age = rs.getInt("age");
+
+                System.out.println("studentId: " + studentId);
+                System.out.println("name: " + name);
+                System.out.println("age: " + age);
+            }
         } catch (SQLException e) {
             throw new RuntimeException(e);
+        }finally {
+            try {
+                pstmt.close();
+                conn.close();
+            } catch (SQLException e) {
+                throw new RuntimeException(e);
+            }
         }
 
 
-
-
+        return studentEntity;
     }
 }
