@@ -16,8 +16,9 @@ public class PropertiesUtil {
             System.out.println("Error message IOEception: " + e.getMessage());
             throw new RuntimeException(e);
         }
-
         return properties;
+
+
     }
 
 }
