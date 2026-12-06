@@ -7,7 +7,10 @@ public interface StudentService {
 
     public void CreateStudent(StudentDto studentDto);
     // Find student information by student id.
+
+    public StudentDto GetStudentbyId(Integer StudentId);
     //Find all student information.
+
     //Update student information by student id.
     //Delete student information by student id.
 
