@@ -2,7 +2,7 @@ package org.shauryax.controller;
 
 import org.shauryax.dto.StudentDto;
 import org.shauryax.service.StudentService;
-import org.shauryax.serviceimpl.StudentServiceImpl;
+import org.shauryax.service.serviceimpl.StudentServiceImpl;
 
 public class CreateStudentController {
 

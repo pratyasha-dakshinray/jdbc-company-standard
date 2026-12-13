@@ -1,5 +1,8 @@
 package org.shauryax.dto;
 
+import lombok.Data;
+
+@Data
 public class StudentDto {
 
     private Integer studId;

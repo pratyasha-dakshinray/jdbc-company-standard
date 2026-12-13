@@ -11,13 +11,18 @@ public interface StudentService {
 
     public StudentDto GetStudentbyId(Integer StudentId);
 
+    public void deleteStudentByID(int id);
+
+
+
     //Find all student information.
 
 
 
     //Update student information by student id.
+    public void UpdateStudentInfo(StudentDto studentDto);
 
-
+    StudentDto[] getAllStudent();
 
     //Delete student information by student id.
 
